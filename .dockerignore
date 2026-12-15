@@ -1,0 +1,12 @@
+# flyctl launch added from .gitignore
+target
+**/.direnv
+
+# flyctl launch added from cf-worker/.gitignore
+cf-worker/target
+cf-worker/**/**/*.rs.bk
+cf-worker/**/wasm-pack.log
+cf-worker/**/build
+cf-worker/**/.wrangler
+cf-worker/**/dist
+fly.toml
